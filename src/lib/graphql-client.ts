@@ -9,7 +9,7 @@ export function getPayloadGraphqlUrl(): string {
   return (
     process.env.PAYLOAD_GRAPHQL_URL ??
     process.env.NEXT_PUBLIC_PAYLOAD_GRAPHQL_URL ??
-    "http://127.0.0.1:3001/api/graphql"
+    "http://127.0.0.1:3002/api/graphql"
   );
 }
 
